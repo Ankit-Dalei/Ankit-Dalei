@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="Ankit Dalei: Founder, Raccoon Studio. Co-founder and CTO, Zenkul. CTO, AdvancX." width="100%"/>
+  <img src="./Assests/banner.svg" alt="Ankit Dalei: Founder, Raccoon Studio. Co-founder and CTO, Zenkul. CTO, AdvancX." width="100%"/>
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@ I am a founder and full stack engineer working across web platforms, IoT systems
 ### Technology
 
 <p align="center">
-  <img src="./skills.svg" alt="React, Next.js, JavaScript, HTML5, CSS3, Node.js, Express, MongoDB, MySQL, Arduino" width="100%"/>
+  <img src="./Assests/skills.svg" alt="React, Next.js, JavaScript, HTML5, CSS3, Node.js, Express, MongoDB, MySQL, Arduino" width="100%"/>
 </p>
 
 ### Work With Me
